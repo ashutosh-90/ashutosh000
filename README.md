@@ -105,6 +105,7 @@ Learned:
 
 - 📧 Email: ipm25035@iimj.ac.in
 - 💼 LinkedIn: *(https://www.linkedin.com/in/ashutosh-d-)*
+- phone no. - 7889742218
 - 📍 Jammu, India
 
 ---
